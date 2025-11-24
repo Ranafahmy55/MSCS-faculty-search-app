@@ -40,7 +40,7 @@ This web application scrapes faculty information from the UIC MSCS website and m
 
 ## Project Structure
 
-\`\`\`text
+```text
 Faculty-search-app/
 │
 ├── app.py
@@ -57,7 +57,7 @@ Faculty-search-app/
 └── static/
     └── css/
         └── style.css
-\`\`\`
+```
 
 ## How to Run
 
@@ -65,14 +65,14 @@ Faculty-search-app/
 
 2. Install dependencies:
 
-\`\`\`bash
+```bash
 pip install -r requirements.txt
-\`\`\`
+```
 
 3. Run the app:
 
-\`\`\`bash
+```bash
 python app.py
-\`\`\`
+```
 
 4. Open the URL shown in the terminal (e.g., `http://127.0.0.1:81`) in your browser.
