@@ -40,30 +40,39 @@ This web application scrapes faculty information from the UIC MSCS website and m
 
 ## Project Structure
 
+\`\`\`text
 Faculty-search-app/
 │
 ├── app.py
-├── Faculty_info.json # auto-generated on startup
+├── Faculty_info.json          # auto-generated on startup
 ├── requirements.txt
 │
 ├── templates/
-│ ├── Final.html
-│ ├── emails.html
-│ ├── teaching.html
-│ └── more_info.html
+│   ├── Final.html
+│   ├── emails.html
+│   ├── error.html
+│   ├── teaching.html
+│   └── more_info.html
 │
 └── static/
     └── css/
         └── style.css
+\`\`\`
 
 ## How to Run
 
 1. (Optional) Create and activate a virtual environment  
 
 2. Install dependencies:
+
+\`\`\`bash
 pip install -r requirements.txt
+\`\`\`
 
 3. Run the app:
+
+\`\`\`bash
 python app.py
+\`\`\`
 
 4. Open the URL shown in the terminal (e.g., `http://127.0.0.1:81`) in your browser.
