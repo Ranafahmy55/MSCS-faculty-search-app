@@ -1,0 +1,41 @@
+<html>
+  <head>
+    <link href="/static/css/style.css" type="text/css" rel="stylesheet" />
+    <title>More Info</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <h1>How This App Works</h1>
+
+        <div class="more-info-text">
+          <p>
+            The MSCS_faculty_scrape function scrapes faculty names, emails, office hours, and teaching 
+            schedules from the UIC MSCS faculty website. For each faculty member it builds a structured 
+            record containing their contact information, office hours text, and a list of teaching 
+            schedule entries. That data is stored in a dictionary and written to a JSON file named 
+            Faculty_info.json.
+          </p>
+          <p>
+            The Flask app provides a web page where users can enter part of a faculty email to find 
+            matching faculty members. When an email search is submitted, the app looks up matches in 
+            the JSON file and displays each faculty member’s name, email, and office hours using 
+            Jinja templates. If no match is found, the app shows a friendly message instead of an 
+            empty result.
+          </p>
+          <p>
+            The second form lets users search by time and day of week. Users enter a time and select 
+            a day and whether it is am or pm. The app converts the time to 24 hour format, filters the 
+            structured teaching schedules stored in the JSON file by day and hour, and shows which faculty 
+            members are teaching at that time along with the course and contact email. If no classes are 
+            found, the app displays a message letting the user know.
+          </p>
+        </div>
+
+        <div id="footer">
+          To return to home page click <a href="/">here</a>.
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

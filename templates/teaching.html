@@ -1,0 +1,34 @@
+<html>
+  <head>
+    <link href="/static/css/style.css" type="text/css" rel="stylesheet" />
+    <title>Teaching</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <h1>Faculty Teaching on {{ day }} at {{ time }} {{ am_pm }}</h1>
+
+
+        <div class="result-text">
+          {% if message %}
+            <p>{{ message }}</p>
+          {% else %}
+            {% for item in results %}
+              <p>
+                <strong>{{ item.name }}</strong><br>
+                Course: {{ item.course }}<br>
+                Time: {{ item.start_time }} to {{ item.end_time }}<br>
+                Email: {{ item.email }}
+              </p>
+            {% endfor %}
+          {% endif %}
+        </div>
+
+        <div id="footer">
+          To return to home page click <a href="/">here</a>. For more info click
+          <a href="/more_info">here</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+flask
+beautifulsoup4
+urllib3
+html5lib

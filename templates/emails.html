@@ -1,0 +1,32 @@
+<html>
+  <head>
+    <link href="/static/css/style.css" type="text/css" rel="stylesheet" />
+    <title>Faculty Results</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <h1>Faculty Members Matching Your Search</h1>
+
+        <div class="result-text">
+          {% for item in results %}
+            {% if item.email %}
+              <p>
+                <strong>{{ item.name }}</strong><br>
+                Email: {{ item.email }}<br>
+                Office hours: {{ item.office_hours }}
+              </p>
+            {% else %}
+              <p>{{ item.name }}</p>
+            {% endif %}
+          {% endfor %}
+        </div>
+
+        <div id="footer">
+          To return to home page click <a href="/">here</a>.
+          For more info click <a href="/more_info">here</a>.
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

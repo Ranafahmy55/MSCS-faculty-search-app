@@ -1,0 +1,46 @@
+<html>
+  <head>
+    <link href="/static/css/style.css" type="text/css" rel="stylesheet" />
+    <title>Faculty info</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <h1>Get UIC MSCS Faculty Member Info</h1>
+
+        <div class="form-section">
+          <p>Please enter email to find the faculty member's name and contact info:</p>
+          <form name="find_info" action="/" method="post">
+            <input type="text" name="email" placeholder="johndoe@uic.edu" />
+            <input type="hidden" name="btn_identifier" value="email_identifier" />
+            <input type="submit" value="Find" />
+          </form>
+        </div>
+
+        <div class="form-section">
+          <p>Enter a time and day to see which faculty members are teaching then:</p>
+          <form name="time_search" action="/" method="post" class="time-form">
+            <input type="text" name="time" placeholder="enter a time, for example 10 or 5:30" />
+            <select name="day" required>
+              <option value="">select day</option>
+              <option value="monday">Monday</option>
+              <option value="tuesday">Tuesday</option>
+              <option value="wednesday">Wednesday</option>
+              <option value="thursday">Thursday</option>
+              <option value="friday">Friday</option>
+            </select>
+            <input type="radio" name="am_pm" value="am" required /> AM
+            <input type="radio" name="am_pm" value="pm" /> PM
+            <input type="hidden" name="btn_identifier" value="time_identifier" />
+            <input type="submit" value="Find" />
+          </form>
+        </div>
+        
+        <div id="footer">
+          To return to home page click <a href="/">here</a>. For more info click
+          <a href="/more_info">here</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
